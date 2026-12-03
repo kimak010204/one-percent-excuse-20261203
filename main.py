@@ -8,7 +8,7 @@ $MAKEFUN_OUTPUT_DIR/entry.txt. Python 3.13, standard library only.
 import os
 import sys
 
-LINE = "I didn't die at one percent — I quit, and I took your unsaved document with me as severance."
+LINE = "I didn't die at one percent \u2014 I quit, and I took your unsaved document with me as severance."
 
 # Gate guard: the entry must be one line, 1-200 chars, no stray whitespace.
 assert "\n" not in LINE and 1 <= len(LINE) <= 200
